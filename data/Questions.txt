@@ -1,1 +1,15 @@
-Sample question
+I. What does CPU stand for?
+II. Which language is known as a markup language?
+III. What is the result of 12 x 5?
+IV. Which device is used to print documents?
+V. What is the brain of a computer?
+VI. Which of the following is an operating system?
+VII. Which is the largest continent in the world?
+VIII. How many bits are in one byte?
+IX. What is the binary equivalent of decimal 5?
+X. Which planet is known as the Red Planet?
+XI. What is the value of 15 squared?
+XII. Which data type is used to store true or false values in Java?
+XIII. Who is known as the father of computers?
+XIV. Which component is used to store data permanently?
+XV. What is the largest ocean in the world?
