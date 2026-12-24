@@ -1,1 +1,60 @@
-
+1)Central Processing Unit
+2)Computer Personal Unit
+3)Central Program Utility
+4)Control Processing User
+1)HTML
+2)Java
+3)C++
+4)Python
+1)50
+2)55
+3)60
+4)65
+1)Scanner
+2)Printer
+3)Keyboard
+4)Monitor
+1)RAM
+2)Hard Disk
+3)CPU
+4)Mouse
+1)Windows
+2)Java
+3)HTML
+4)Oracle
+1)Africa
+2)Europe
+3)Asia
+4)Australia
+1)4
+2)8
+3)16
+4)32
+1)101
+2)110
+3)100
+4)111
+1)Venus
+2)Jupiter
+3)Mars
+4)Saturn
+1)200
+2)225
+3)250
+4)215
+1)int
+2)char
+3)boolean
+4)double
+1)Alan Turing
+2)Bill Gates
+3)Charles Babbage
+4)Tim Berners-Lee
+1)RAM
+2)ROM
+3)Cache
+4)Register
+1)Atlantic Ocean
+2)Indian Ocean
+3)Arctic Ocean
+4)Pacific Ocean
